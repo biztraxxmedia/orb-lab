@@ -1,0 +1,24 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "abyss-ink",
+  "name": "Abyss",
+  "category": "liquid",
+  "style": "ink",
+  "description": "Deep-sea teal ink in black water with drifting motes.",
+  "colors": {
+    "primary": "#00e5c7",
+    "secondary": "#0b4bd1",
+    "accent": "#000207",
+    "anger": "#ff1e3c",
+    "eyes": "#bffff4"
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [
+    "mist",
+    "particles"
+  ],
+  "fxIntensity": 0.8,
+  "order": 3
+}

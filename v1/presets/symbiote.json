@@ -1,0 +1,41 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "symbiote",
+  "name": "Symbiote",
+  "category": "angry",
+  "style": "chrome",
+  "description": "Black glossy goo; spikes and tendrils whip out when it gets loud.",
+  "colors": {
+    "primary": "#0b0b12",
+    "secondary": "#4a4a66",
+    "accent": "#ffffff",
+    "anger": "#ff1030",
+    "eyes": "#ffffff"
+  },
+  "shape": {
+    "spikes": 22,
+    "spikeLength": 1.0,
+    "spikeWidth": 0.22,
+    "tendrils": 5,
+    "wobble": 0.9,
+    "ripple": 1.3
+  },
+  "eyes": {
+    "enabled": true,
+    "size": 1.15,
+    "spacing": 1.05
+  },
+  "effects": [
+    "lightning"
+  ],
+  "mood": {
+    "default": "speaking",
+    "auto": true,
+    "spikeBias": 0.08,
+    "spikeStart": 0.4,
+    "tendrilStart": 0.6,
+    "tint": 1,
+    "jitter": 1.2
+  },
+  "order": 13
+}

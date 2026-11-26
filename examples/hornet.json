@@ -1,0 +1,48 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "hornet",
+  "name": "Hornet",
+  "category": "angry",
+  "description": "Glossy yellow-black liquid metal that bristles when loud.",
+  "style": "chrome",
+  "colors": {
+    "primary": "#ffd21a",
+    "secondary": "#1a1a1a",
+    "accent": "#ffffff",
+    "anger": "#ff6a00",
+    "eyes": "#ffffff"
+  },
+  "shape": {
+    "radius": 0.85,
+    "blobiness": 0.35,
+    "wobble": 0.4,
+    "ripple": 1.2,
+    "satellites": 1,
+    "spikes": 24,
+    "spikeLength": 0.6,
+    "spikeWidth": 0.14,
+    "tendrils": 0,
+    "speed": 1.3
+  },
+  "eyes": {
+    "enabled": true,
+    "size": 1.2,
+    "spacing": 1.0
+  },
+  "effects": [
+    "lightning",
+    "sparkles"
+  ],
+  "fxIntensity": 0.8,
+  "background": "black",
+  "mood": {
+    "default": "speaking",
+    "auto": true,
+    "spikeBias": 0.06,
+    "spikeStart": 0.4,
+    "tint": 0.5,
+    "jitter": 1.6,
+    "attack": 0.3,
+    "release": 1.2
+  }
+}

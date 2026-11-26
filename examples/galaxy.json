@@ -1,0 +1,39 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "galaxy",
+  "name": "Galaxy",
+  "category": "spirit",
+  "description": "A pocket galaxy with a Saturn ring; the star band flares with speech.",
+  "style": "custom",
+  "colors": {
+    "primary": "#5b2bff",
+    "secondary": "#22d3ff",
+    "accent": "#ffffff",
+    "anger": "#ff2a4a",
+    "eyes": "#ffffff"
+  },
+  "shape": {
+    "satellites": 1,
+    "wobble": 0.35,
+    "spikes": 16,
+    "spikeLength": 0.7,
+    "tendrils": 0
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [
+    "particles",
+    "halo"
+  ],
+  "mood": {
+    "default": "calm",
+    "auto": true,
+    "spikeStart": 0.75,
+    "tint": 0.3
+  },
+  "shader": {
+    "shade": "vec3 q = normalize(s.q);\nfloat sw = fbm(s.q*1.8 + vec3(0., uPhase*.3, 0.));\nfloat band = 1. - smoothstep(0., .35, abs(q.y + .25*sw));\nvec3 stars = vec3(pow(hash13(floor(s.q*60.)), 40.)) * 3.;\nvec3 col = mix(uC0, uC1, .5 + .5*sw) * band * (.6 + 1.4*uVoice) + stars * (.4 + uTrans);\ncol += env(s.r) * s.fr * .6 + uC2 * pow(1. - s.ndv, 3.) * 1.2;\nreturn col;",
+    "sdf": "vec2 t = vec2(length(p.xz) - gR*1.55, p.y);\nreturn length(t) - .018;"
+  }
+}

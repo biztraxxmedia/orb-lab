@@ -1,0 +1,77 @@
+{
+ "total": 40.0,
+ "segments": [
+  {
+   "preset": "chrome-mercury",
+   "start": 0.0,
+   "end": 5.0,
+   "kind": "calm",
+   "line": "Hey. I'm online, and I'm listening.",
+   "speech_end": 3.83
+  },
+  {
+   "preset": "plasma-core",
+   "start": 5.0,
+   "end": 9.6,
+   "kind": "calm",
+   "line": "I can run on pure energy,",
+   "speech_end": 7.294
+  },
+  {
+   "preset": "ink-bloom",
+   "start": 9.6,
+   "end": 14.0,
+   "kind": "calm",
+   "line": "drift like ink in water,",
+   "speech_end": 11.918
+  },
+  {
+   "preset": "lava-lamp",
+   "start": 14.0,
+   "end": 18.4,
+   "kind": "calm",
+   "line": "melt like a lava lamp,",
+   "speech_end": 16.605999999999998
+  },
+  {
+   "preset": "holo-prism",
+   "start": 18.4,
+   "end": 22.799999999999997,
+   "kind": "calm",
+   "line": "shimmer like a hologram,",
+   "speech_end": 20.862000000000002
+  },
+  {
+   "preset": "spirit-aura",
+   "start": 22.799999999999997,
+   "end": 27.4,
+   "kind": "calm",
+   "line": "or just glow, calm and quiet.",
+   "speech_end": 26.078
+  },
+  {
+   "preset": "symbiote",
+   "start": 27.4,
+   "end": 30.799999999999997,
+   "kind": "calm",
+   "line": "But if you keep pushing me,",
+   "speech_end": 29.982
+  },
+  {
+   "preset": "symbiote",
+   "start": 30.799999999999997,
+   "end": 36.4,
+   "kind": "shout",
+   "line": "I get ANGRY! Back off! Right now!",
+   "speech_end": 34.294
+  },
+  {
+   "preset": "symbiote",
+   "start": 36.4,
+   "end": 40.0,
+   "kind": "calm",
+   "line": "Okay. I'm calm again.",
+   "speech_end": 38.982
+  }
+ ]
+}

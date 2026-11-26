@@ -1,0 +1,29 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "spirit-aura",
+  "name": "Spirit Aura",
+  "category": "spirit",
+  "style": "spirit",
+  "description": "Ethereal soft-glow presence with floating light motes.",
+  "colors": {
+    "primary": "#9fe8ff",
+    "secondary": "#c7a6ff",
+    "accent": "#ffffff",
+    "anger": "#ff3a5a",
+    "eyes": "#ffffff"
+  },
+  "shape": {
+    "wobble": 0.8,
+    "satellites": 2
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [
+    "halo",
+    "particles",
+    "sparkles"
+  ],
+  "glow": 1.3,
+  "order": 9
+}

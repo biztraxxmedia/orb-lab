@@ -1,0 +1,26 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "guardian",
+  "name": "Guardian",
+  "category": "spirit",
+  "style": "spirit",
+  "description": "Warm golden guardian spirit with kind eyes.",
+  "colors": {
+    "primary": "#ffe3a0",
+    "secondary": "#ffbf5e",
+    "accent": "#fffaf0",
+    "anger": "#ff3b2a",
+    "eyes": "#fff8e8"
+  },
+  "eyes": {
+    "enabled": true,
+    "size": 1.05,
+    "spacing": 1
+  },
+  "effects": [
+    "halo",
+    "particles"
+  ],
+  "glow": 1.2,
+  "order": 10
+}

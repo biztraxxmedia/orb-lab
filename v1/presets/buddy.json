@@ -1,0 +1,26 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "buddy",
+  "name": "Buddy",
+  "category": "assistant",
+  "style": "chrome",
+  "description": "Friendly assistant blob with eyes; Siri-style sheen.",
+  "colors": {
+    "primary": "#9fc2ff",
+    "secondary": "#58e1ff",
+    "accent": "#ffffff",
+    "anger": "#ff2c44",
+    "eyes": "#e9fbff"
+  },
+  "eyes": {
+    "enabled": true,
+    "size": 1,
+    "spacing": 1
+  },
+  "effects": [
+    "halo",
+    "particles"
+  ],
+  "fxIntensity": 0.6,
+  "order": 12
+}

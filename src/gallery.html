@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AIBlob · Voice Orb Gallery</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#050608;color:#e9edf5;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+#gl{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:2}
+header{position:sticky;top:0;z-index:5;padding:18px 22px 12px;background:linear-gradient(#050608 70%,rgba(5,6,8,0));}
+h1{margin:0;font-size:22px;font-weight:700;letter-spacing:.3px}h1 span{background:linear-gradient(90deg,#8fd3ff,#c79bff,#ff8fc8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{opacity:.6;font-size:13px;margin:3px 0 12px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:11px;padding:7px 12px;cursor:pointer}
+button:hover{background:rgba(255,255,255,.13)}button.on{background:rgba(120,170,255,.28);border-color:rgba(140,185,255,.55)}button.ang.on{background:rgba(255,50,70,.32);border-color:rgba(255,90,100,.6)}
+select option{background:#1a1d27}
+.lbl{opacity:.5;font-size:11px;text-transform:uppercase;letter-spacing:.9px;margin-left:6px}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;padding:8px 22px 40px}
+.card{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.pv{aspect-ratio:1/1;background:#000;cursor:pointer;position:relative}
+.pv .cat{position:absolute;left:10px;top:10px;font-size:10.5px;text-transform:uppercase;letter-spacing:1px;padding:3px 8px;border-radius:8px;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.12);z-index:3}
+.info{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.name{font-weight:650;font-size:15.5px}.desc{opacity:.6;font-size:12.5px;min-height:34px}
+.chips{display:flex;flex-wrap:wrap;gap:4px}.chip{font-size:10.5px;padding:2px 7px;border-radius:7px;background:rgba(255,255,255,.07);opacity:.8}
+.sw{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:3px;vertical-align:-2px;border:1px solid rgba(255,255,255,.2)}
+.acts{display:flex;gap:6px;margin-top:auto}.acts button{flex:1;padding:6px 4px}.acts a{flex:1.3;text-align:center;text-decoration:none;color:#0b0d12;background:linear-gradient(90deg,#9fd8ff,#d1b0ff);border-radius:11px;padding:6px 4px;font-weight:650;font-size:13px}
+footer{opacity:.4;font-size:12px;padding:0 22px 30px}
+@media (max-width:640px){header{position:relative}.sub{font-size:12px}}
+#err{display:none;padding:30px;text-align:center}
+</style></head>
+<body>
+<canvas id="gl"></canvas>
+<header>
+  <h1><span>AIBlob</span> · voice orb presets</h1>
+  <div class="sub">Live previews. Tap a blob to open it full screen with every setting, the mic, recording and the agent API.</div>
+  <div class="bar" id="bar">
+    <span class="lbl">Preview</span>
+    <button data-mode="idle">Idle</button><button data-mode="talk">Talking</button><button data-mode="angry" class="ang">Angry</button><button data-mode="cycle">Cycle</button>
+    <button id="mic">🎙 Use mic</button>
+    <span class="lbl">Quality</span><select id="q"><option>low</option><option selected>medium</option><option>high</option></select>
+    <span id="fps" class="lbl"></span>
+  </div>
+</header>
+<div id="err"></div>
+<main id="grid"></main>
+<footer>Presets live in <code>presets/*.json</code>. Make new ones with PROMPT_TEMPLATE.md, then run <code>python3 build.py</code>.</footer>
+<script>window.AIBLOB_FRAG=`{{FRAG}}`;</script>
+<script>{{CORE}}</script>
+<script>window.AIBLOB_PRESETS={{PRESETS}};</script>
+<script>{{GALLERY}}</script>
+</body></html>

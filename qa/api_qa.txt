@@ -1,0 +1,47 @@
+{
+ "methods": [
+  "setMood",
+  "setAutoMood",
+  "setStyle",
+  "setPreset",
+  "setLevel",
+  "setColors",
+  "setEffects",
+  "setEyes",
+  "speak",
+  "setQuality",
+  "setSensitivity",
+  "setBackground",
+  "useMic",
+  "useFile",
+  "useDemo",
+  "stopAudio",
+  "record",
+  "setClean",
+  "getPreset",
+  "presets",
+  "getState",
+  "renderFrame"
+ ],
+ "direct": {
+  "style": "holo",
+  "primary": "#ff0000",
+  "effects": [
+   "rings",
+   "sparkles"
+  ],
+  "eyes": true,
+  "bg": "transparent",
+  "mood": 0.35,
+  "tier": "medium"
+ },
+ "postMessage": {
+  "preset": "symbiote",
+  "mood": 0.67,
+  "effects": [
+   "lightning"
+  ]
+ },
+ "auto": true
+}
+errors: []

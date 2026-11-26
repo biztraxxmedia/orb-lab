@@ -1,0 +1,38 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "storm-core",
+  "name": "Storm Core",
+  "category": "angry",
+  "style": "plasma",
+  "description": "Electric storm; lightning arcs and ice spikes when agitated.",
+  "colors": {
+    "primary": "#6b5cff",
+    "secondary": "#3ee8ff",
+    "accent": "#ffffff",
+    "anger": "#ff2a6a",
+    "eyes": "#ffffff"
+  },
+  "shape": {
+    "spikes": 24,
+    "spikeLength": 1.1,
+    "spikeWidth": 0.16,
+    "tendrils": 0
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [
+    "lightning",
+    "rings",
+    "halo"
+  ],
+  "mood": {
+    "default": "calm",
+    "auto": true,
+    "spikeStart": 0.45,
+    "tint": 0.8,
+    "jitter": 1.3
+  },
+  "glow": 1.2,
+  "order": 15
+}

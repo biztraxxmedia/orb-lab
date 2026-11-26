@@ -1,0 +1,26 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "neon-hologram",
+  "name": "Neon Hologram",
+  "category": "holographic",
+  "style": "holo",
+  "description": "Sci-fi projection with scanlines and a friendly face.",
+  "colors": {
+    "primary": "#25ffd2",
+    "secondary": "#2a7bff",
+    "accent": "#b6fff0",
+    "anger": "#ff2850",
+    "eyes": "#c8fff4"
+  },
+  "eyes": {
+    "enabled": true,
+    "size": 1,
+    "spacing": 1
+  },
+  "effects": [
+    "rings",
+    "halo"
+  ],
+  "scanlines": true,
+  "order": 8
+}

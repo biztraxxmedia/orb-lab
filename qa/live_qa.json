@@ -1,0 +1,42 @@
+{
+ "1440x900": {
+  "errors": [],
+  "audio_voice_max": 0.9999999524189044,
+  "audio_gate_max": 1,
+  "fps": [
+   11,
+   11,
+   11
+  ],
+  "tier": "low",
+  "after_api": {
+   "preset": "symbiote",
+   "mood": 0.74,
+   "auto": false
+  },
+  "after_keys": {
+   "style": "lava",
+   "auto": false
+  }
+ },
+ "390x844": {
+  "errors": [],
+  "audio_voice_max": 0.9999987783605074,
+  "audio_gate_max": 1,
+  "fps": [
+   18,
+   18,
+   18
+  ],
+  "tier": "low",
+  "after_api": {
+   "preset": "symbiote",
+   "mood": 0.93,
+   "auto": false
+  },
+  "after_keys": {
+   "style": "lava",
+   "auto": false
+  }
+ }
+}

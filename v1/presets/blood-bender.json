@@ -1,0 +1,39 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "blood-bender",
+  "name": "Blood Bender",
+  "category": "angry",
+  "style": "chrome",
+  "description": "Glossy crimson liquid pulled into whipping tendrils.",
+  "colors": {
+    "primary": "#7a0010",
+    "secondary": "#ff1e3c",
+    "accent": "#ffd0d6",
+    "anger": "#ff0018",
+    "eyes": "#ffe0e0"
+  },
+  "shape": {
+    "spikes": 14,
+    "spikeLength": 0.8,
+    "tendrils": 6,
+    "satellites": 3,
+    "blobiness": 0.6,
+    "wobble": 0.8
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [
+    "mist",
+    "halo"
+  ],
+  "mood": {
+    "default": "calm",
+    "auto": true,
+    "spikeStart": 0.55,
+    "tendrilStart": 0.45,
+    "tint": 0.6,
+    "jitter": 0.8
+  },
+  "order": 14
+}

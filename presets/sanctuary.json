@@ -1,0 +1,25 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "sanctuary",
+  "name": "Sanctuary",
+  "category": "spirit",
+  "style": "spirit",
+  "description": "Emerald mist spirit, calm and grounded.",
+  "colors": {
+    "primary": "#5dffa8",
+    "secondary": "#2fd7ff",
+    "accent": "#e8fff4",
+    "anger": "#ff3355",
+    "eyes": "#e8fff4"
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [
+    "mist",
+    "halo",
+    "sparkles"
+  ],
+  "fxIntensity": 0.9,
+  "order": 11
+}

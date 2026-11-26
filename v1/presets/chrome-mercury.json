@@ -1,0 +1,26 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "chrome-mercury",
+  "name": "Chrome Mercury",
+  "category": "liquid",
+  "style": "chrome",
+  "description": "Polished liquid metal with studio reflections.",
+  "colors": {
+    "primary": "#d6dde8",
+    "secondary": "#7fb2ff",
+    "accent": "#ffffff",
+    "anger": "#ff2236",
+    "eyes": "#ffffff"
+  },
+  "shape": {
+    "satellites": 3,
+    "blobiness": 0.5
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [
+    "halo"
+  ],
+  "order": 0
+}

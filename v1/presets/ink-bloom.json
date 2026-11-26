@@ -1,0 +1,26 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "ink-bloom",
+  "name": "Ink Bloom",
+  "category": "liquid",
+  "style": "ink",
+  "description": "Glass drop with blue and magenta ink swirling inside.",
+  "colors": {
+    "primary": "#2a3dff",
+    "secondary": "#ff2fa4",
+    "accent": "#03040c",
+    "anger": "#ff1530",
+    "eyes": "#ffffff"
+  },
+  "shape": {
+    "satellites": 2,
+    "blobiness": 0.55
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [
+    "mist"
+  ],
+  "order": 2
+}

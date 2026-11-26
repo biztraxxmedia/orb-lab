@@ -1,0 +1,25 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "plasma-core",
+  "name": "Plasma Core",
+  "category": "energy",
+  "style": "plasma",
+  "description": "Contained energy with electric veins and orbiting rings.",
+  "colors": {
+    "primary": "#3ccaff",
+    "secondary": "#b45cff",
+    "accent": "#ffffff",
+    "anger": "#ff2848",
+    "eyes": "#ffffff"
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [
+    "halo",
+    "rings",
+    "particles"
+  ],
+  "glow": 1.2,
+  "order": 5
+}

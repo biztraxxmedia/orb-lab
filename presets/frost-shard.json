@@ -1,0 +1,37 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "frost-shard",
+  "name": "Frost Shard",
+  "category": "angry",
+  "style": "holo",
+  "description": "Ice crystal; anger grows icicle spikes instead of going red.",
+  "colors": {
+    "primary": "#bfefff",
+    "secondary": "#7fb7ff",
+    "accent": "#ffffff",
+    "anger": "#5ad1ff",
+    "eyes": "#ffffff"
+  },
+  "shape": {
+    "spikes": 24,
+    "spikeLength": 1.0,
+    "spikeWidth": 0.15,
+    "tendrils": 0,
+    "wobble": 0.4
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [
+    "sparkles",
+    "halo"
+  ],
+  "mood": {
+    "default": "calm",
+    "auto": true,
+    "spikeStart": 0.4,
+    "tint": 0.35,
+    "jitter": 0.6
+  },
+  "order": 16
+}

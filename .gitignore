@@ -1,0 +1,8 @@
+__pycache__/
+qa/*.png
+qa/tmp/
+demo/frames/
+demo/*.wav
+demo/video_only.mp4
+demo/feature_log.json
+demo/render.log

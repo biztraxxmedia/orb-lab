@@ -1,0 +1,29 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "lava-lamp",
+  "name": "Lava Lamp",
+  "category": "liquid",
+  "style": "lava",
+  "description": "Waxy glowing blobs that split and merge.",
+  "colors": {
+    "primary": "#ff4d1a",
+    "secondary": "#ffb02e",
+    "accent": "#ff2d6a",
+    "anger": "#ff0f1f",
+    "eyes": "#fff0d0"
+  },
+  "shape": {
+    "satellites": 4,
+    "spread": 1.15,
+    "satSize": 0.45,
+    "blobiness": 0.6,
+    "wobble": 0.8,
+    "speed": 0.7
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [],
+  "background": "gradient",
+  "order": 4
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "holo-prism",
+  "name": "Holo Prism",
+  "category": "holographic",
+  "style": "holo",
+  "description": "Thin-film iridescent soap-bubble chrome.",
+  "colors": {
+    "primary": "#7df9ff",
+    "secondary": "#ff7dfa",
+    "accent": "#fff27d",
+    "anger": "#ff2a4a",
+    "eyes": "#ffffff"
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [
+    "rings",
+    "sparkles"
+  ],
+  "fxIntensity": 0.7,
+  "order": 7
+}

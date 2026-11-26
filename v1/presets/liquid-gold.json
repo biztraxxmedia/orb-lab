@@ -1,0 +1,28 @@
+{
+  "schema": "aiblob-preset/1",
+  "id": "liquid-gold",
+  "name": "Liquid Gold",
+  "category": "liquid",
+  "style": "chrome",
+  "description": "Molten 24k gold, warm rim light and sparkles.",
+  "colors": {
+    "primary": "#ffc35a",
+    "secondary": "#ff8a2e",
+    "accent": "#fff1c9",
+    "anger": "#ff2a12",
+    "eyes": "#fff6d8"
+  },
+  "shape": {
+    "satellites": 3,
+    "wobble": 0.7
+  },
+  "eyes": {
+    "enabled": false
+  },
+  "effects": [
+    "sparkles",
+    "halo"
+  ],
+  "glow": 0.8,
+  "order": 1
+}
